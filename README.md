@@ -9,7 +9,7 @@ Application written by [Giancarlo Bacchio](https://github.com/Gianbacchio)
 
 This library provides an interface for [Telegram Bot API](https://core.telegram.org/bots/api). It is written using Arduino IDE and works using ESP8266.
 
-It is possible to define your personal Bot, make it able to read and write messges, recieve orders and report data collected from the field. 
+It is possible to define your personal Bot, make it able to read and write messages, receive orders and report data collected from the field.
 
 
 ## Getting the code
@@ -47,7 +47,6 @@ Here are listed some examples to help you to build your own Bot:
 ## License
 
 You may copy, distribute and modify the software provided that modifications are described and licensed for free under [LGPL-3](http://www.gnu.org/licenses/lgpl-3.0.html). Derivatives works (including modifications or anything statically linked to the library) can only be redistributed under [LGPL-3](http://www.gnu.org/licenses/lgpl-3.0.html), but applications that use the library don't have to be.
-
 
 
 
