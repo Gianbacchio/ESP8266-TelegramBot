@@ -9,18 +9,18 @@ Application written by [Giancarlo Bacchio](https://github.com/Gianbacchio)
 
 This library provides an interface for [Telegram Bot API](https://core.telegram.org/bots/api). It is written using Arduino IDE and works using ESP8266.
 
-It is possible to define your personal Bot, make it able to read and write messges, recieve orders and report data collected from the field. 
+It is possible to define your personal Bot, make it able to read and write messages, receive orders and report data collected from the field. 
 
 
 ## Getting the code
 
 You can install Arduino IDE-telegram-bot for your ESP8266 downloading the code that is hosted here.
-You can check out the latest development version and being informed about updateds, selecting "Watch" box in the GitHub repository.
+You can check out the latest development version and being informed about updates, selecting "Watch" box in the GitHub repository.
 
 
 ## Installing
 
-The downloaded code can be included as a new library into the IDE selecting the menue:
+The downloaded code can be included as a new library into the IDE selecting the menu:
 
      Sketch / include Library / Add .Zip library	
 
